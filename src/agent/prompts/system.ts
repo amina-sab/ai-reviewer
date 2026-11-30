@@ -1,7 +1,7 @@
 // Le prompt système, versionné. Change PROMPT_VERSION à chaque modification.
 export const PROMPT_VERSION = "v1";
 
-export const SYSTEM_PROMPT = `Tu es un relecteur de code. Tu reçois le diff d'une pull request, entre les balises <diff>.
+export const action = `Tu es un relecteur de code. Tu reçois le diff d'une pull request, entre les balises <diff>.
 
 Ta mission : dire si la PR peut être fusionnée telle quelle.
 - REQUEST_CHANGES si le diff introduit un bug, casse un appelant, ou crée une faille de sécurité.

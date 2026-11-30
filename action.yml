@@ -16,6 +16,10 @@ inputs:
   diff-path:
     description: "Provisoire (étape 6) : chemin d'un fichier .diff à relire"
     required: true
+  github-token:
+    description: "Token utilisé pour commenter la PR"
+    required: false
+    default: ${{ github.token }}
 
 outputs:
   verdict:
